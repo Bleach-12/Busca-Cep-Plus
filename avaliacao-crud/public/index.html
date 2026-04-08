@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Cliente</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Cadastro de Cliente</h1>
+
+    <div id="mensagem" class="mensagem"></div>
+
+    <form id="clienteForm">
+      <input type="hidden" id="clienteId" />
+
+      <label>Nome do cliente
+        <input type="text" id="nome" required />
+      </label>
+
+      <label>Telefone
+        <input type="text" id="telefone" maxlength="15" required />
+      </label>
+
+      <label>CPF
+        <input type="text" id="cpf" maxlength="14" required />
+      </label>
+
+      <label>Email
+        <input type="email" id="email" required />
+      </label>
+
+      <label>CEP
+        <input type="text" id="cep" maxlength="9" required />
+      </label>
+
+      <label>Logradouro
+        <input type="text" id="logradouro" required />
+      </label>
+
+      <label>Número
+        <input type="text" id="numero" required />
+      </label>
+
+      <label>Complemento
+        <input type="text" id="complemento" />
+      </label>
+
+      <label>Bairro
+        <input type="text" id="bairro" required />
+      </label>
+
+      <label>Município
+        <input type="text" id="municipio" required />
+      </label>
+
+      <label>UF
+        <input type="text" id="uf" maxlength="2" required />
+      </label>
+
+      <div class="full actions">
+        <button type="submit" class="primary">Cadastrar</button>
+        <button type="button" id="btnAtualizar" class="warning">Atualizar</button>
+        <button type="button" id="btnLimpar" class="secondary">Limpar</button>
+      </div>
+    </form>
+
+    <h2>Consultar cliente por ID</h2>
+    <div class="consulta">
+      <label>ID do cliente
+        <input type="number" id="consultaId" min="1" />
+      </label>
+      <div class="actions">
+        <button type="button" id="btnBuscar" class="primary">Buscar</button>
+        <button type="button" id="btnExcluir" class="danger">Excluir</button>
+      </div>
+    </div>
+
+    <h2>Resultado da consulta</h2>
+    <pre id="resultado">Nenhum cliente consultado.</pre>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
